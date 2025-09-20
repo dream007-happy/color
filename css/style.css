@@ -1,0 +1,43 @@
+.colorplette{
+    /* border: 1px solid #000; */
+    width: 500px !important;
+    box-shadow: 5px 5px 20px rgba(99, 99, 99, 0.5);
+}
+.colorplette .color{
+    color:rgb(91, 92, 92);
+    font-size: 10px;
+    font-family: 微軟正黑體;
+    line-height: 2;
+    /* border: 1px solid #000; */
+    text-align: center;
+    margin: 0;
+}
+.color1{
+    background-color:#FFFEE1 ;
+     height: 20px;
+}
+.color2{
+     background-color:#99F2E6 ;
+     height: 30px;
+}
+     
+.color3{
+     background-color:#FED7DD ;
+     height: 40px;
+}
+.color4{
+     background-color:#FFACCB ;
+     height: 50px;
+}
+.color5{
+     background-color:#AAB6FB ;
+     height: 60px;
+}
+.color6{
+     background-color:#D0E3FF ;
+     height: 70px;
+}
+.color7{
+     background-color:#EDE9F4 ;
+     height: 300px;
+}
